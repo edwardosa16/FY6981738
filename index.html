@@ -311,6 +311,7 @@ Phillips, B.T., Becker, K.P., Kurumaya, S. et al. (2018). A dexterous, glove-bas
 
   
 
+
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
 <!-- ////////////////////////////// Word count function ////////////////////////////// -->
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
@@ -320,10 +321,12 @@ Phillips, B.T., Becker, K.P., Kurumaya, S. et al. (2018). A dexterous, glove-bas
 <hr>
 
 <script>
+
   // Function to calculate word count for a specified section
   function displayWordCount(sectionId) {
-    // Get the text content from the specified section
-    const text = document.getElementById(sectionId).textContent;
+
+    // Get the paragraph underneath the specified heading
+    const text = document.getElementById(sectionId).nextElementSibling.textContent;
 
     // Split text into words and filter out empty spaces
     const wordArray = text.trim().split(/\s+/);
@@ -356,4 +359,6 @@ Phillips, B.T., Becker, K.P., Kurumaya, S. et al. (2018). A dexterous, glove-bas
 
   // Run the function when the page loads
   window.onload = displayTotalWordCount;
+
 </script>
+
